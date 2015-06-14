@@ -68,7 +68,7 @@ If not, however, we will simply write our welcome/hello stuff and provide two UR
 The last part checks that if it is running under the name of **"main"**, we start the server. The code is fairly straightforward, and the mapping of the URLs to their respective handlers is done by passing them as parameters to the **Application** constructor. 
 First you supply the **URL** (r/ means root),  the **handler file**, which is basically a .py file like the one we are working on right now, and the **name** associated with it. There's **cookie_secret** also which takes random integer and stores it as a cookie.
 
-Next, we move on to the other handlers. Let's do **signup** first by creating a .py file in **root/signup/**.
+Next, we move on to the other handlers. Let's do **signup** first by creating a .py file in **/signup/**.
 
 ```
 __author__ = 'sdpatro'
