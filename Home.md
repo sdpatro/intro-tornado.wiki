@@ -228,7 +228,7 @@ mysql> SELECT * from products;
 ```
 Add these rows into the tables the old fashioned way of **INSERT INTO ... VALUES()** in the console.
 
-** Running Our Server
+## Running Our Server
 Go to your project directory via terminal and run 
 ```
 $ python MainHandler.py
